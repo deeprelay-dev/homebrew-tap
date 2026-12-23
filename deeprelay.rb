@@ -5,21 +5,21 @@
 class Deeprelay < Formula
   desc "deeprelay command-line interface — OpenAI-compatible serverless inference from your terminal."
   homepage "https://deeprelay.ai"
-  version "3.6.7"
+  version "3.6.8"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/deeprelay-dev/deeprelay-cli/releases/download/v3.6.7/deeprelay_3.6.7_darwin_amd64.tar.gz"
-      sha256 "02f9f8f67032fb1c1ebcb30a424c9015a51a954689e99b6b991ca1e393798724"
+      url "https://github.com/deeprelay-dev/deeprelay-cli/releases/download/v3.6.8/deeprelay_3.6.8_darwin_amd64.tar.gz"
+      sha256 "8a3866e23a251879e6c2522b6dfa1c7ee8bbc97182d3a6ffb2dc8a5049cf2a2d"
 
       define_method(:install) do
         bin.install "deeprelay"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/deeprelay-dev/deeprelay-cli/releases/download/v3.6.7/deeprelay_3.6.7_darwin_arm64.tar.gz"
-      sha256 "e3c3e8db335bab61c79a61a1d736a9048e1358dee669a32785ee681204ea649b"
+      url "https://github.com/deeprelay-dev/deeprelay-cli/releases/download/v3.6.8/deeprelay_3.6.8_darwin_arm64.tar.gz"
+      sha256 "4afe5eb91c90e4d1fb197da7a70890add83552faa0d27707a907765e298b5636"
 
       define_method(:install) do
         bin.install "deeprelay"
@@ -29,15 +29,15 @@ class Deeprelay < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/deeprelay-dev/deeprelay-cli/releases/download/v3.6.7/deeprelay_3.6.7_linux_amd64.tar.gz"
-      sha256 "2220b473862a88bfe457b6e7710df7fcede227262ba5fc776b8346c1d55d831a"
+      url "https://github.com/deeprelay-dev/deeprelay-cli/releases/download/v3.6.8/deeprelay_3.6.8_linux_amd64.tar.gz"
+      sha256 "4bc6127511e6bf206eae4496fc68d82e0c6f95d1e1604362137a965163af8480"
       define_method(:install) do
         bin.install "deeprelay"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/deeprelay-dev/deeprelay-cli/releases/download/v3.6.7/deeprelay_3.6.7_linux_arm64.tar.gz"
-      sha256 "edcea8e070d2117b160c9064433b93b4c7678c3bce6a54aafc25e9c64dc86e29"
+      url "https://github.com/deeprelay-dev/deeprelay-cli/releases/download/v3.6.8/deeprelay_3.6.8_linux_arm64.tar.gz"
+      sha256 "1fb841f0080d6f832adbed042a44aaed8bb343b5c68b59c1d03c392cb75a247c"
       define_method(:install) do
         bin.install "deeprelay"
       end
